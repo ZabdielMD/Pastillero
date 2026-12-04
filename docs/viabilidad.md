@@ -29,10 +29,6 @@
 - Los horarios se programan con botones y pantalla, sin computadora.
 - El cuidador recibe las fotos en Telegram y consulta el registro en Google Sheets desde su celular.
 
-## Tiempo
-
-Ver el cronograma en la [metodología](metodologia.md#cronograma).
-
 ## Riesgos
 
 | Riesgo | Probabilidad | Impacto | Mitigación |

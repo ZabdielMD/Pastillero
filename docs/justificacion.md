@@ -25,4 +25,17 @@ SmartPill es un sistema embebido porque es un dispositivo dedicado a una sola ta
 
 ## Por qué se usan tres microcontroladores
 
-> _Por completar:_ explicar la decisión del equipo. Ejemplo: separar en subsistemas permite que el dispensado no dependa del WiFi (si falla internet, el paciente sigue recibiendo su pastilla) y que cada integrante desarrolle y pruebe su parte por separado.
+El sistema se divide en tres subsistemas, cada uno con su propio microcontrolador:
+
+| Placa | Microcontrolador | Función |
+|---|---|---|
+| Arduino UNO | ATmega328P | Dispensador: lleva la hora, guarda los horarios, mueve los servomotores, muestra la información en la LCD y activa la alarma |
+| ESP32-CAM | ESP32 | Evidencia: toma una foto al detectar movimiento y la envía por WiFi a Telegram |
+| NodeMCU | ESP8266 | Registro: lee las tarjetas RFID y guarda fecha, hora y medicamento en Google Sheets |
+
+Las razones de esta división son:
+
+- **El dispensado no depende de internet.** La función crítica (entregar la pastilla a tiempo) corre en el Arduino UNO, que no usa WiFi. Si falla la red, el paciente sigue recibiendo su medicamento; solo se pierden temporalmente las fotos o el registro.
+- **Cada microcontrolador se usa en lo que hace mejor.** El ATmega328P es simple y confiable para tareas de tiempo real; el ESP32 tiene la potencia y la memoria necesarias para manejar la cámara; el ESP8266 es económico y suficiente para enviar datos por WiFi.
+- **Desarrollo y pruebas en paralelo.** Cada subsistema se programa y se prueba por separado antes de integrarlo, lo que facilita encontrar fallas y repartir el trabajo en el equipo.
+- **Una falla no detiene todo el sistema.** Si uno de los subsistemas se reinicia o falla, los otros dos siguen funcionando.

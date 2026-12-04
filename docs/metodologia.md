@@ -69,7 +69,7 @@ flowchart LR
 
 ## Integración
 
-- **Actividades:** montar los subsistemas en un solo prototipo y conectar el Arduino con la ESP32-CAM.
+- **Actividades:** montar los tres subsistemas en un solo prototipo y verificar que funcionen juntos.
 - **Resultado:** prototipo funcionando completo.
 
 ## Pruebas
@@ -84,30 +84,3 @@ flowchart LR
 ## Documentación
 
 - **Actividades:** mantener actualizado este repositorio con fotos, diagramas y resultados.
-
-## Mejoras respecto al proyecto original
-
-| Problema en el proyecto original | Mejora propuesta |
-|---|---|
-| La cámara no se entera de cuándo se suelta una pastilla; solo reacciona al sensor PIR | Una salida del Arduino avisa a la ESP32-CAM (con divisor de voltaje, porque la ESP32 trabaja a 3.3 V) |
-| Las alarmas se ejecutan una sola vez y hay que reprogramarlas | Alarmas que se repiten todos los días |
-| El menú permite 5 alarmas pero solo se revisan 3 | Limitar el menú a 3 alarmas, una por servomotor |
-| Error al apagar la alarma: `EEPROM.write(addrActive, 0)` escribe en una dirección incorrecta | Corregir la dirección de memoria |
-| Falta el código del ESP8266 con RFID | Escribirlo desde cero |
-| El código usa un RTC DS1302 (librería `virtuabotixRTC`) | Usar el DS3231 comprado, con la librería `RTClib`, conectado por I2C junto con la LCD |
-| Los servos y la ESP32-CAM se alimentan con pilas de 9 V | Fuente de 5 V y al menos 2 A, con tierra común |
-
-> _Por completar:_ el equipo decide cuáles de estas mejoras se implementan.
-
-## Cronograma
-
-| Semana | Actividad | Responsable |
-|---|---|---|
-| _Por completar_ | Requisitos y arquitectura | |
-| | Compra de componentes | |
-| | Programación del dispensador | |
-| | Programación de la cámara | |
-| | Programación del RFID | |
-| | Integración | |
-| | Pruebas y ajustes | |
-| | Documentación final | |

@@ -2,7 +2,7 @@
 
 ## Necesidad observada
 
-> _Por completar:_ describir el caso real que motivó el proyecto (por ejemplo, un familiar o conocido que toma varios medicamentos al día, o la experiencia de un cuidador). Incluir quién es, cuántos medicamentos toma y qué problemas ha tenido.
+En nuestro entorno observamos que hay personas que no llevan un buen control de sus medicamentos o que tienden a olvidar tomarlos. Cuando un tratamiento incluye varias pastillas a distintas horas del día, es común saltarse una dosis, tomarla tarde o no recordar si ya se tomó.
 
 ## Problema
 
@@ -41,7 +41,7 @@ Las personas que deben tomar varios medicamentos a horas fijas, especialmente ad
 | RF-02 | Manejar 3 medicamentos distintos | 3 compartimentos independientes, uno por servomotor |
 | RF-03 | Programar los horarios desde el propio dispositivo | Configurable con botones y pantalla, sin computadora |
 | RF-04 | Alertar al paciente cuando es hora de su dosis | El buzzer suena hasta que el paciente confirma con un botón |
-| RF-05 | Generar evidencia fotográfica de cada dispensado | La foto llega a Telegram en ≤ 10 segundos |
+| RF-05 | Generar evidencia fotográfica cuando la persona se acerca al dispensador | La foto llega a Telegram en ≤ 10 segundos |
 | RF-06 | Registrar cada toma | Fecha, hora y medicamento quedan en Google Sheets en cada escaneo RFID |
 
 ### No funcionales
@@ -50,5 +50,5 @@ Las personas que deben tomar varios medicamentos a horas fijas, especialmente ad
 |---|---|---|
 | RNF-01 | Conservar los horarios si se corta la energía | Horarios guardados en EEPROM y hora mantenida por el RTC con su pila |
 | RNF-02 | Operación continua | ≥ 24 horas funcionando sin reinicios |
-| RNF-03 | Costo accesible | Costo total ≤ $____ MXN (ver [viabilidad](viabilidad.md)) |
+| RNF-03 | Costo accesible | Costo total ≤ $700 MXN (ver [viabilidad](viabilidad.md)) |
 | RNF-04 | Funcionamiento sin internet | El dispensado y la alarma funcionan aunque no haya WiFi |

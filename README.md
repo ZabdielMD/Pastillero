@@ -10,7 +10,7 @@ SmartPill es un dispensador automático que entrega el medicamento correcto a la
 |---|---|
 | [Definición del problema](docs/problema.md) | Necesidad, afectados, delimitación y requisitos medibles |
 | [Justificación del sistema embebido](docs/justificacion.md) | Por qué la solución requiere un sistema embebido |
-| [Metodología de diseño](docs/metodologia.md) | Etapas de diseño, arquitectura, conexiones y cronograma |
+| [Metodología de diseño](docs/metodologia.md) | Etapas de diseño, arquitectura y conexiones |
 | [Viabilidad](docs/viabilidad.md) | Viabilidad técnica, económica y operativa, riesgos y consumo de recursos |
 | [Pruebas](docs/pruebas.md) | Pruebas que verifican cada requisito |
 | [Materiales](hardware/materiales.md) | Lista de componentes |
@@ -34,10 +34,7 @@ flowchart LR
     end
     CAM -- WiFi --> TG[Bot de Telegram]
     ESP -- WiFi --> GS[Google Sheets]
-    UNO -. señal de dispensado .-> CAM
 ```
-
-> La línea punteada es una mejora propuesta respecto al proyecto original: que el Arduino avise a la ESP32-CAM cuando suelta una pastilla.
 
 ## Estructura del repositorio
 
@@ -70,4 +67,4 @@ smartpill/
 
 ## Créditos
 
-Este proyecto se basa en [SmartPill - Dispensador de pastillas inteligente](https://github.com/DanielChaparro82/SmartPill-Dispensador-de-pastillas-inteligente), de Eduardo Daniel Chaparro Salazar, Ali Yasmin Zagal Hernández y Pedro Luis Romero Gómez. Las mejoras que hicimos sobre la versión original se describen en la [metodología](docs/metodologia.md).
+Este proyecto se basa en [SmartPill - Dispensador de pastillas inteligente](https://github.com/DanielChaparro82/SmartPill-Dispensador-de-pastillas-inteligente), de Eduardo Daniel Chaparro Salazar, Ali Yasmin Zagal Hernández y Pedro Luis Romero Gómez.
