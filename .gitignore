@@ -1,0 +1,14 @@
+# Datos sensibles
+secrets.h
+
+# Archivos generados al compilar
+build/
+*.bin
+*.elf
+*.hex
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
