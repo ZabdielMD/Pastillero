@@ -64,7 +64,3 @@ smartpill/
 | Zabdiel Monjaraz Domínguez | Repositorio y documentación |
 | _Por completar_ | _Por completar_ |
 | _Por completar_ | _Por completar_ |
-
-## Créditos
-
-Este proyecto se basa en [SmartPill - Dispensador de pastillas inteligente](https://github.com/DanielChaparro82/SmartPill-Dispensador-de-pastillas-inteligente), de Eduardo Daniel Chaparro Salazar, Ali Yasmin Zagal Hernández y Pedro Luis Romero Gómez.
