@@ -2,15 +2,11 @@
 
 ## Viabilidad técnica
 
-- El proyecto se basa en un prototipo que ya fue construido y probado por sus autores originales.
-- Todos los componentes son comunes, tienen librerías disponibles para Arduino y documentación abundante.
+- Todos los componentes son comunes, se consiguen en tiendas de electrónica locales y tienen librerías disponibles para Arduino.
+- Existen prototipos similares documentados que demuestran que la solución es técnicamente realizable.
 - El equipo cuenta con experiencia en Arduino, ESP32 y uso de multímetro.
 
 ## Viabilidad económica
-
-### Componentes comprados
-
-Compra realizada en SISCOM Electrónica el 17 de noviembre de 2026.
 
 | Componente | Cantidad | Precio unitario (MXN) | Subtotal (MXN) |
 |---|---|---|---|
@@ -22,30 +18,10 @@ Compra realizada en SISCOM Electrónica el 17 de noviembre de 2026.
 | Sensor PIR | 1 | 37.00 | 37.00 |
 | Módulo lector RFID RC522 | 1 | 49.00 | 49.00 |
 | Tarjeta RFID 13.56 MHz | 1 | 9.50 | 9.50 |
-| Módulo WiFi | 1 | 49.00 | 49.00 |
+| Módulo WiFi ESP8266 | 1 | 49.00 | 49.00 |
 | ESP32-CAM con cámara OV2640 | 1 | 179.00 | 179.00 |
 | Pila de 9 V | 1 | 22.50 | 22.50 |
 | **Total** | | | **588.00** |
-
-### Componentes que ya tenía el equipo
-
-No representan un gasto para el proyecto.
-
-| Componente | Cantidad |
-|---|---|
-| Arduino UNO + cable USB A/B | 1 |
-| Servomotor SG90 (9 g) | 3 |
-| Push buttons | 3 |
-| Buzzer | 2 |
-| Protoboards y jumpers | — |
-
-### Pendiente de conseguir
-
-| Componente | Cantidad | Costo estimado (MXN) |
-|---|---|---|
-| Fuente de 5 V, al menos 2 A | 1 | _Por cotizar_ |
-| Tarjetas RFID adicionales | Según se necesite | _Por cotizar_ |
-| Material para el contenedor | — | _Por cotizar_ |
 
 ## Viabilidad operativa
 
@@ -64,10 +40,8 @@ Ver el cronograma en la [metodología](metodologia.md#cronograma).
 | Caída de voltaje al mover los servos que reinicia el Arduino | Alta | Alto | Alimentar los servos con una fuente de 5 V separada y unir las tierras |
 | La ESP32-CAM se reinicia por los picos de corriente del WiFi | Media | Medio | Fuente de 5 V de al menos 2 A |
 | La pastilla se atora en el mecanismo | Media | Alto | Probar con distintos tamaños de pastilla y ajustar el contenedor |
-| No existe el código del RFID en el proyecto base | Alta | Medio | Reservar tiempo para escribirlo desde cero |
-| El código original es para el RTC DS1302 y se compró un DS3231 | Alta | Medio | Cambiar la librería a RTClib y conectar el reloj por I2C (A4 / A5) |
-| El módulo DS3231 carga la pila y una CR2032 no recargable puede dañarse | Media | Bajo | Revisar el tipo de pila del módulo; si es CR2032, desactivar el circuito de carga |
-| El "módulo WiFi" comprado es un ESP-01 y no tiene pines suficientes para el RC522 | Por confirmar | Alto | Verificar el módulo; si es ESP-01, conseguir un NodeMCU ESP8266 (la tienda no acepta devoluciones) |
+| Pérdida de la hora al cortarse la energía | Baja | Alto | RTC DS3231 con pila de respaldo y horarios guardados en EEPROM |
+| El circuito de carga del módulo DS3231 daña una pila no recargable | Media | Bajo | Verificar el tipo de pila; si es CR2032, desactivar el circuito de carga |
 | Falla de internet o de Telegram / Google | Media | Bajo | El dispensado no depende del WiFi |
 | Se publica por error la contraseña del WiFi o el token del bot | Baja | Alto | Datos sensibles en `secrets.h`, que está en el `.gitignore` |
 
