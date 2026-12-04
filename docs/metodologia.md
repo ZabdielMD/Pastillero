@@ -41,8 +41,8 @@ flowchart LR
 | Botón "OK" | D3 |
 | Botón "modo" | D4 |
 | Buzzer | D5 |
-| RTC DS1302 (CLK / DAT / RST) | D6 / D7 / D8 |
-| LCD I2C (SDA / SCL) | A4 / A5 |
+| LCD I2C (SDA / SCL), dirección 0x27 | A4 / A5 |
+| RTC DS3231 (SDA / SCL), dirección 0x68 | A4 / A5 (compartidos con la LCD) |
 
 **Evidencia — ESP32-CAM**
 
@@ -94,6 +94,7 @@ flowchart LR
 | El menú permite 5 alarmas pero solo se revisan 3 | Limitar el menú a 3 alarmas, una por servomotor |
 | Error al apagar la alarma: `EEPROM.write(addrActive, 0)` escribe en una dirección incorrecta | Corregir la dirección de memoria |
 | Falta el código del ESP8266 con RFID | Escribirlo desde cero |
+| El código usa un RTC DS1302 (librería `virtuabotixRTC`) | Usar el DS3231 comprado, con la librería `RTClib`, conectado por I2C junto con la LCD |
 | Los servos y la ESP32-CAM se alimentan con pilas de 9 V | Fuente de 5 V y al menos 2 A, con tierra común |
 
 > _Por completar:_ el equipo decide cuáles de estas mejoras se implementan.

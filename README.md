@@ -20,7 +20,7 @@ SmartPill es un dispensador automático que entrega el medicamento correcto a la
 ```mermaid
 flowchart LR
     subgraph D[Dispensador - Arduino UNO]
-        RTC[RTC DS1302] --> UNO((Arduino UNO))
+        RTC[RTC DS3231] --> UNO((Arduino UNO))
         BTN[Botones] --> UNO
         UNO --> SRV[3 servomotores]
         UNO --> LCD[LCD 16x2 I2C]
