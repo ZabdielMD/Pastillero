@@ -51,12 +51,6 @@ smartpill/
 └── cloud/           Script de Google Apps Script
 ```
 
-## Cómo empezar
-
-1. Clonar el repositorio.
-2. En `firmware/camara_esp32cam/` y `firmware/rfid_esp8266/`, copiar `secrets.example.h` como `secrets.h` y escribir ahí la red WiFi y los tokens.
-3. `secrets.h` está en el `.gitignore`: **nunca se sube al repositorio**.
-
 ## Equipo
 
 | Integrante | Rol |
