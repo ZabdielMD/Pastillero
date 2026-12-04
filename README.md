@@ -1,8 +1,8 @@
-# SmartPill — Dispensador de pastillas inteligente
+# Dispensador de pastillas inteligente
 
 > Proyecto de la materia **Embedded Systems 2026** — ESCOM, IPN.
 
-SmartPill es un dispensador automático que entrega el medicamento correcto a la hora programada, avisa al paciente con una alarma y deja evidencia (foto y registro) de cada toma para que un familiar o cuidador pueda dar seguimiento a distancia.
+El proyecto es un dispensador automático que entrega el medicamento correcto a la hora programada, avisa al paciente con una alarma y deja evidencia (foto y registro) de cada toma para que un familiar o cuidador pueda dar seguimiento a distancia.
 
 ## Documentación
 
@@ -62,5 +62,5 @@ smartpill/
 | Integrante | Rol |
 |---|---|
 | Zabdiel Monjaraz Domínguez | Repositorio y documentación |
-| _Por completar_ | _Por completar_ |
-| _Por completar_ | _Por completar_ |
+| _....._ | _....._ |
+| _......_ | _......_ |
